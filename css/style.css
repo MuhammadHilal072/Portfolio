@@ -363,3 +363,16 @@ a:focus-visible, button:focus-visible {
   .nav { position: relative; }
   .section { padding-top: 54px; }
 }
+
+/* Clear labeled social buttons */
+.hero-social a {
+  padding: 10px 20px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--snow);
+}
+.hero-social a:hover {
+  background: rgba(185, 215, 255, 0.14);
+  border-color: var(--ice);
+}
