@@ -4,14 +4,14 @@
 (function () {
   "use strict";
 
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ---------- Mobile nav ---------- */
-  var toggle = document.getElementById("navToggle");
-  var links = document.getElementById("navLinks");
+  const toggle = document.getElementById("navToggle");
+  const links = document.getElementById("navLinks");
   if (toggle && links) {
     toggle.addEventListener("click", function () {
-      var open = links.classList.toggle("open");
+      const open = links.classList.toggle("open");
       toggle.setAttribute("aria-expanded", String(open));
       toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     });
@@ -24,15 +24,15 @@
   }
 
   /* ---------- Typing effect ---------- */
-  var typed = document.getElementById("typed");
+  const typed = document.getElementById("typed");
   if (typed && !reduceMotion) {
-    var roles = ["Web Developer", "React Developer", "Node.js Developer", "Problem Solver"];
-    var roleIndex = 0;
-    var charIndex = roles[0].length;
-    var deleting = true;
+    const roles = ["Web Developer", "React Developer", "Node.js Developer", "Problem Solver"];
+    let roleIndex = 0;
+    let charIndex = roles[0].length;
+    let deleting = true;
 
     function tick() {
-      var word = roles[roleIndex];
+      const word = roles[roleIndex];
       if (deleting) {
         charIndex -= 1;
         typed.textContent = word.slice(0, charIndex);
@@ -58,9 +58,9 @@
   }
 
   /* ---------- Scroll reveal ---------- */
-  var revealItems = document.querySelectorAll(".reveal");
+  const revealItems = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && !reduceMotion) {
-    var observer = new IntersectionObserver(
+    const observer = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
           if (entry.isIntersecting) {
@@ -77,19 +77,19 @@
   }
 
   /* ---------- Falling snow ---------- */
-  var canvas = document.getElementById("snow");
+  const canvas = document.getElementById("snow");
   if (!canvas || reduceMotion) return;
-  var ctx = canvas.getContext("2d");
-  var flakes = [];
-  var width = 0;
-  var height = 0;
+  const ctx = canvas.getContext("2d");
+  let flakes = [];
+  let width = 0;
+  let height = 0;
 
   function resize() {
     width = canvas.width = window.innerWidth;
     height = canvas.height = window.innerHeight;
-    var count = Math.min(130, Math.floor(width / 11));
+    const count = Math.min(130, Math.floor(width / 11));
     flakes = [];
-    for (var i = 0; i < count; i += 1) {
+    for (let i = 0; i < count; i += 1) {
       flakes.push({
         x: Math.random() * width,
         y: Math.random() * height,
