@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Hilal — Full-Stack Web Developer</title>
+<meta name="description" content="Portfolio of Muhammad Hilal, full-stack web developer and BS Computer Software Engineering student at UET Mardan.">
+<style>
+  :root{--navy:#07142e;--navy2:#0b1e42;--snow:#f4f8ff;--ice:#b9d7ff;--muted:#c7d6f2;--line:rgba(185,215,255,.25)}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,#1d3a73 0,transparent 60%),linear-gradient(180deg,var(--navy),var(--navy2));color:var(--snow);line-height:1.6}
+  .wrap{max-width:920px;margin:0 auto;padding:28px 22px 64px}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:8px 0 36px}
+  .brand{font-weight:700;letter-spacing:.02em}.moon{color:var(--ice)}
+  nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:15px}
+  .hero{padding:36px 0 28px;position:relative}
+  .hero:before{content:"☾";position:absolute;right:6px;top:-6px;font-size:92px;color:rgba(185,215,255,.55);line-height:1}
+  .eyebrow{color:var(--ice);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+  h1{font-size:clamp(40px,7vw,68px);line-height:1.05;margin:10px 0 8px}
+  h2{font-size:28px;margin:44px 0 12px}
+  .role{font-size:clamp(20px,3.5vw,28px);color:var(--ice);margin:0 0 14px;font-weight:650}
+  p{color:var(--muted);max-width:68ch}
+  .buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .btn{display:inline-block;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:650;border:1px solid var(--line);color:var(--snow)}
+  .btn.primary{background:var(--snow);color:var(--navy);border-color:var(--snow)}
+  section{border-top:1px solid var(--line);margin-top:36px;padding-top:8px}
+  .skills{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}
+  .skills li{border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--snow);background:rgba(255,255,255,.04)}
+  footer{margin-top:52px;color:var(--muted);font-size:14px}
+  a:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="brand"><span class="moon">☾</span> Muhammad Hilal</div>
+    <div><a href="#about">About</a><a href="#skills">Skills</a></div>
+  </nav>
+
+  <header class="hero">
+    <div class="eyebrow">Full-Stack Web Developer</div>
+    <h1>Muhammad Hilal</h1>
+    <p class="role">I build clean, useful web apps.</p>
+    <p>I build with JavaScript, Node.js, Express, and MongoDB — frontend, backend, database, and login systems.</p>
+    <div class="buttons">
+      <a class="btn primary" href="#about">About me</a>
+      <a class="btn" href="https://github.com/MuhammadHilal072">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/muhammad-hilal-dev/">LinkedIn</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a BS Computer Software Engineering student at UET Mardan, in my 5th semester.</p>
+    <p>I build full-stack web applications and I am learning and building every day. I am open to internships, part-time work, and small freelance projects.</p>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <ul class="skills">
+      <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li>
+      <li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>MySQL</li>
+      <li>Git</li><li>GitHub</li>
+    </ul>
+  </section>
+
+  <footer>☾ Moonlight Snow · Mardan, Pakistan</footer>
+</div>
+</body>
+</html>
